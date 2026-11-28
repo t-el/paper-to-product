@@ -19,3 +19,9 @@ entries:
     verdict: "Feature"
     score: 6
     url: "/reports/2026/11/28/"
+  - date: "2026-11-28"
+    arxiv_id: "2611.34380"
+    product: "PathProof"
+    verdict: "Feature"
+    score: 5.5
+    url: "/reports/2026/11/28/2/"
